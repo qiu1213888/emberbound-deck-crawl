@@ -1,0 +1,7 @@
+out/
+out2/
+*.tar.gz
+node_modules/
+.DS_Store
+kit-extract/
+BUILD-NOTE.md
